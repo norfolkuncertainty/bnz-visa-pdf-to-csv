@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # Convert a BNZ Visa statement PDF to CSV with columns: date,merchant,amount
 # Debits are positive, credits (refunds) are negative, and card payments
 # ("PAYMENT - THANK YOU") are skipped.
