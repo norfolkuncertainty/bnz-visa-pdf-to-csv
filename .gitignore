@@ -1,0 +1,4 @@
+# Statements and output contain personal financial data
+*.pdf
+*.csv
+.~lock.*
